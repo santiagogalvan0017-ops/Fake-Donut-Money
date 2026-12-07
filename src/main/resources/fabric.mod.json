@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "fakemoney",
+  "version": "${version}",
+  "name": "Fake Donut Money",
+  "description": "Purely visual client-side mod that fakes a DonutSMP-style money system, ranks, shards, and playtime. Everything is client-side only. Nothing is sent to the server.",
+  "authors": ["Player"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.player.fakemoney.FakeMoneyClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
