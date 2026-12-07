@@ -98,7 +98,7 @@ public final class FakeEconomy {
     private static void playPaymentSound() {
         MinecraftClient mc = MinecraftClient.getInstance();
         // master(sound, pitch, volume)
-        mc.getSoundManager().play(PositionedSoundInstance.master(SoundEvents.ENTITY_EXPERIENCE_ORB_PICKUP, 1.3f, 1.0f));
-        mc.getSoundManager().play(PositionedSoundInstance.master(SoundEvents.ENTITY_PLAYER_LEVELUP, 1.6f, 0.35f));
+mc.getSoundManager().play(PositionedSoundInstance.ui(SoundEvents.ENTITY_EXPERIENCE_ORB_PICKUP, 1.3f, 1.0f));
+mc.getSoundManager().play(PositionedSoundInstance.ui(SoundEvents.ENTITY_PLAYER_LEVELUP, 1.6f, 0.35f));
     }
 }
